@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+
 
 ## Project info
 
@@ -8,9 +8,9 @@
 
 There are several ways of editing your application.
 
-**Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/ce23d1f2-6393-44c5-985d-247c0c3e020e) and start prompting.
+
+Simply visit the (https://lovable.dev/projects/ce23d1f2-6393-44c5-985d-247c0c3e020e) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
